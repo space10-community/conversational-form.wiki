@@ -1,1 +1,0 @@
-Documentation, roadmap etc. will be added to the wiki.
