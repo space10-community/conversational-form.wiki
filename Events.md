@@ -2,7 +2,9 @@ You can pass in a `cf.EventDispatcher` instance to listen for events of your Con
 
 ```javascript
 const dispatcher = new cf.EventDispatcher();
-dispatcher.addEventListener(cf.FlowEvents.FLOW_UPDATE, window.onFlowUpdate.bind(this), false);
+dispatcher.addEventListener(cf.FlowEvents.FLOW_UPDATE, function(event){
+	// your code here
+}, false);
 const cf = new cf.ConversationalForm({
 	formEl: document.getElementById("my-form"),
 	eventDispatcher: dispatcher
