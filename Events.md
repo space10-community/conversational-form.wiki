@@ -97,6 +97,7 @@ event.detail: cf.ControlElement || cf.OptionButton
 ---
 
 `cf.UserInputEvents.CONTROL_ELEMENTS_ADDED`
+
 When a control element has been added
 ```javascript
 event.detail: cf.ControlElementsDTO
@@ -104,6 +105,7 @@ event.detail: cf.ControlElementsDTO
 ---
 
 `cf.OptionButtonEvents.CLICK`
+
 Option element click, normally you would use cf.ControlElementEvents.SUBMIT_VALUE
 ```javascript
 event.detail: cf.OptionButton
@@ -111,6 +113,7 @@ event.detail: cf.OptionButton
 ---
 
 `cf.ControlElementEvents.PROGRESS_CHANGE`
+
 Opload a file, get progress event
 ```javascript
 event.detail: cf.ControlElementProgressStates.BUSY || cf.ControlElementProgressStates.READY || cf.ControlElementProgressStates.READY
@@ -118,12 +121,14 @@ event.detail: cf.ControlElementProgressStates.BUSY || cf.ControlElementProgressS
 ---
 
 `cf.UserInputEvents.HEIGHT_CHANGE`
+
 When height of input field change
 ```javascript
 	detail: number //this.inputElement.scrollHeight
 ```
 
 `cf.UserInputEvents.KEY_CHANGE`
+
 ```javascript
 event.detail: {
 	dto: cf.FlowDTO
@@ -134,8 +139,23 @@ event.detail: {
 ---
 
 `cf.UserInputEvents.SUBMIT`
+
 On user submits value
 ```javascript
 event.detail: cf.FlowDTO
 ```
+---
+
+`cf.UserInputEvents.FOCUS`
+
+On user input field Focus
+
+
+---
+
+`cf.UserInputEvents.FOCUS`
+
+On user input field Focus
+
+
 ---
