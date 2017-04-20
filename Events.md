@@ -1,11 +1,11 @@
 You can pass in a `cf.EventDispatcher` instance to listen for events of your Conversational Form instance.
 
 ```javascript
-const dispatcher = new cf.EventDispatcher();
+var dispatcher = new cf.EventDispatcher();
 dispatcher.addEventListener(cf.FlowEvents.FLOW_UPDATE, function(event){
 	// your code here
 }, false);
-const cf = new cf.ConversationalForm({
+var cf = new cf.ConversationalForm({
 	formEl: document.getElementById("my-form"),
 	eventDispatcher: dispatcher
 });
@@ -153,9 +153,9 @@ On user input field Focus
 
 ---
 
-`cf.UserInputEvents.FOCUS`
+`cf.UserInputEvents.BLUR`
 
-On user input field Focus
+On user input field Blur (focus removed)
 
 
 ---
