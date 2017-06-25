@@ -1,4 +1,4 @@
-Setup Voice control of a form element.
+### Setup Voice control of a form element.
 
 See the two examples [speech to text](https://space10-community.github.io/conversational-form/voice-input.html) and [speech to text + text to speech](https://space10-community.github.io/conversational-form/voice-input-output.html) to get insights into how to implement various APIs. Be aware that in the examples we use HTML5 standard APIs, but these could just as well be 3rd party like [Google Cloud Speech API](https://cloud.google.com/speech/)
 
@@ -51,7 +51,9 @@ See this [example](https://space10-community.github.io/conversational-form/voice
 **Optional** boolean
 `awaitingCallback` can be set to `true` to include an API in-between user input and 
 set awaiting callback, as we will await the speak in this example
-
+```javascript
+awaitingCallback: true
+```
 ---
 `input`
 **Mandatory method**
@@ -66,13 +68,18 @@ input: (resolve, reject, mediaStream) => {
 ---
 `cancelInput`
 **Optional** method
-Can be used to cancel the input call.
+can be used to cancel the input call.
 ```javascript
 cancelInput: function() {
 	
 }
 ```
 
-See examples above for integration.
+#### See examples above for integration.
 
-[Browser support](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia#Browser compatibility)
+Feature [Browser support](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia#Browser_compatibility)
+
+Examples browser support, please see each of them
+[speech to text](https://space10-community.github.io/conversational-form/voice-input.html) and [speech to text + text to speech](https://space10-community.github.io/conversational-form/voice-input-output.html)
+they use new APIs...
+
