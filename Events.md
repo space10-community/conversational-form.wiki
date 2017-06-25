@@ -159,3 +159,10 @@ On user input field Blur (focus removed)
 
 
 ---
+
+`cf.MicrophoneBridgeEvent.TERMNIAL_ERROR`
+
+When Microphone interface termniates
+
+
+---
