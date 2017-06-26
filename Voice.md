@@ -82,6 +82,10 @@ cancelInput: function() {
 Feature [Browser support](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia#Browser_compatibility)
 
 Examples browser support, please see each of them
-[speech to text](https://space10-community.github.io/conversational-form/voice-input.html) and [speech to text + text to speech](https://space10-community.github.io/conversational-form/voice-input-output.html)
-they use new APIs...
+
+[speech to text](https://space10-community.github.io/conversational-form/voice-input.html)
+
+[speech to text + text to speech](https://space10-community.github.io/conversational-form/voice-input-output.html)
+
+Be aware that examples are using bleeding-edge browser features like [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)..
 
