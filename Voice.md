@@ -2,6 +2,8 @@
 
 See the two examples [speech to text](https://space10-community.github.io/conversational-form/voice-input.html) and [speech to text + text to speech](https://space10-community.github.io/conversational-form/voice-input-output.html) to get insights into how to implement various APIs. Be aware that in the examples we use HTML5 standard APIs, but these could just as well be 3rd party like [Google Cloud Speech API](https://cloud.google.com/speech/)
 
+Be aware that Voice only works with elements `input[type="text/password/email/radio"]`.
+
 You need to instantiate Conversational Form manually, here is a snippet:
 
 ```javascript
