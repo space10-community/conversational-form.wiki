@@ -46,7 +46,7 @@ robot:{
 ```javascript
 user:{
 	// to show thinking state or not, defaults to false;
-	showThinking: false
+	showThinking: false,
 	
 	// to show user thumbnail, defaults to false
 	showThumb: false
