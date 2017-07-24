@@ -220,3 +220,18 @@ On user input field Blur (focus removed)
 `cf.MicrophoneBridgeEvent.TERMNIAL_ERROR`
 
 When Microphone interface termniates
+
+***
+
+
+`cf.ControlElementsEvents.CHANGED`
+
+When control elements changed, added or removed elements
+
+***
+
+
+`cf.ControlElementsEvents.ON_RESIZE`
+
+When control elements resizes
+
