@@ -32,6 +32,8 @@ number (milliseconds), controls the timeout of how long it shall take for contro
 #### robot interface
 ```javascript
 robot:{
+	// show thinking dots for robot, defaults to 0
+	robotResponseTime: 0,
 	// the delay in-between chained robot responses, in milliseconds
 	chainedResponseTime: 250
 },
