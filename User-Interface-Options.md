@@ -7,6 +7,7 @@ conversationalForm = window.cf.ConversationalForm.startTheConversation({
 	userInterfaceOptions:{
 		controlElementsInAnimationDelay: 250,
 		robot: {
+			robotResponseTime: 0,
 			chainedResponseTime: 400
 		},
 		user:{
